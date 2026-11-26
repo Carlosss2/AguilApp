@@ -1,0 +1,47 @@
+body {
+  position: relative;
+  overflow-x: hidden;
+  min-height: 100dvh;
+}
+
+/* Marcas de agua abstractas con forma de águila a los costados */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset-block: 0;
+  width: min(38vw, 520px);
+  pointer-events: none;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  opacity: 0.09;
+  filter: contrast(0.9) saturate(0.9);
+}
+
+body::before {
+  left: -6vw;
+  background-image: url("../../assets/images/aguilapp-watermark.svg");
+  transform: scaleX(-1);
+}
+
+body::after {
+  right: -6vw;
+  background-image: url("../../assets/images/aguilapp-watermark.svg");
+}
+
+@media (max-width: 1024px) {
+  body::before,
+  body::after {
+    opacity: 0.06;
+    width: min(46vw, 420px);
+  }
+}
+
+@media (max-width: 768px) {
+  body::before,
+  body::after {
+    display: none;
+  }
+}

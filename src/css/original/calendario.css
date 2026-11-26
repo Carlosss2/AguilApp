@@ -1,0 +1,373 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #25292d;
+    color: #ffffff;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- BARRA LATERAL --- */
+.barra-lateral {
+    width: 260px;
+    background-color: #1f2226;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px 15px;
+    border-right: 1px solid #383c42;
+}
+
+.logo-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #383c42;
+}
+
+.circulo-aguila {
+    background-color: #7d1136;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.logo-sidebar h1 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.menu-lateral ul {
+    list-style: none;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-lateral a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e0e0e0;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.menu-lateral li.activo a,
+.menu-lateral a:hover {
+    background-color: #7d1136;
+    color: #ffffff;
+}
+
+.pie-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 20px;
+    border-top: 1px solid #383c42;
+}
+
+.texto-cecytech p {
+    font-size: 14px;
+    font-style: italic;
+}
+
+.texto-cecytech span {
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* --- CONTENIDO DERECHO --- */
+.contenido-derecho {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado Superior */
+.encabezado-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    border-bottom: 1px solid #383c42;
+}
+
+.nombre-plantel {
+    font-size: 20px;
+    font-weight: 400;
+    color: #e0e0e0;
+}
+
+.perfil-usuario {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.notificacion {
+    position: relative;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.insignia {
+    position: absolute;
+    top: -5px;
+    right: -6px;
+    background-color: #e63946;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.avatar {
+    background-color: #4a4e54;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nombre-alumno {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* --- PANEL CALENDARIO --- */
+.panel-calendario {
+    flex: 1;
+    padding: 25px 35px;
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.titulo-seccion {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.icono-titulo {
+    font-size: 32px;
+}
+
+.titulo-seccion h2 {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+/* Selector de Mes (< Octubre >) */
+.selector-mes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 360px;
+    margin: 0 auto 20px auto;
+}
+
+.selector-mes h3 {
+    font-size: 24px;
+    font-weight: 400;
+    color: #e0e0e0;
+}
+
+.btn-flecha {
+    background-color: #3a3d42;
+    color: #ffffff;
+    border: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-flecha:hover {
+    background-color: #7d1136;
+}
+
+/* Cuadrícula del Calendario */
+.contenedor-grid-calendario {
+    background-color: #36393f;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    border: 1px solid #4e5259;
+}
+
+.tabla-calendario {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    text-align: center;
+}
+
+.tabla-calendario th {
+    background-color: #3f434a;
+    color: #b82956;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 4px;
+    border-bottom: 1px solid #4e5259;
+    border-right: 1px solid #4e5259;
+}
+
+.tabla-calendario th:last-child {
+    border-right: none;
+}
+
+.tabla-calendario td {
+    height: 68px;
+    border-bottom: 1px solid #4e5259;
+    border-right: 1px solid #4e5259;
+    padding: 6px 4px;
+    vertical-align: middle;
+}
+
+.tabla-calendario td:last-child {
+    border-right: none;
+}
+
+.tabla-calendario tr:last-child td {
+    border-bottom: none;
+}
+
+.num-dia {
+    display: block;
+    font-size: 17px;
+    color: #e6e6e6;
+}
+
+/* Etiquetas pequeñas dentro de las celdas */
+.etiqueta-evento {
+    margin-top: 4px;
+    padding: 2px 4px;
+    border-radius: 4px;
+    font-size: 9px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.1;
+}
+
+/* Colores compartidos para etiquetas y badges */
+.azul {
+    background-color: #6b9ec9;
+}
+
+.verde {
+    background-color: #5cb874;
+}
+
+.dorado {
+    background-color: #c2b067;
+}
+
+/* --- COLUMNA DERECHA --- */
+.columna-eventos-mes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    padding-top: 15px;
+}
+
+.boton-bandeja {
+    background-color: #7d1136;
+    color: #ffffff;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.boton-bandeja:hover {
+    background-color: #5c0b27;
+    transform: scale(1.03);
+}
+
+.tarjeta-lista-eventos {
+    width: 100%;
+    background-color: #36393f;
+    border-radius: 18px;
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.fila-evento {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.badge-dia {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.fila-evento p {
+    font-size: 16px;
+    color: #f0f0f0;
+}
+
+/* Pie de página (Footer) */
+.pie-pagina {
+    text-align: center;
+    padding: 18px;
+    color: #999999;
+    font-size: 13px;
+    border-top: 1px solid #383c42;
+}
+
+.redes-sociales {
+    margin-top: 5px;
+}
+
+.redes-sociales a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.redes-sociales a:hover {
+    color: #d94b78;
+}

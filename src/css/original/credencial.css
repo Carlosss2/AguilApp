@@ -1,0 +1,416 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #25292d;
+    color: #ffffff;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- BARRA LATERAL --- */
+.barra-lateral {
+    width: 260px;
+    background-color: #1f2226;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px 15px;
+    border-right: 1px solid #383c42;
+}
+
+.logo-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #383c42;
+}
+
+.circulo-aguila {
+    background-color: #7d1136;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.logo-sidebar h1 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.menu-lateral ul {
+    list-style: none;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-lateral a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e0e0e0;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.menu-lateral li.activo a,
+.menu-lateral a:hover {
+    background-color: #7d1136;
+    color: #ffffff;
+}
+
+.pie-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 20px;
+    border-top: 1px solid #383c42;
+}
+
+.texto-cecytech p {
+    font-size: 14px;
+    font-style: italic;
+}
+
+.texto-cecytech span {
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* --- CONTENIDO DERECHO --- */
+.contenido-derecho {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado Superior */
+.encabezado-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    border-bottom: 1px solid #383c42;
+}
+
+.nombre-plantel {
+    font-size: 20px;
+    font-weight: 400;
+    color: #e0e0e0;
+}
+
+.perfil-usuario {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.notificacion {
+    position: relative;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.insignia {
+    position: absolute;
+    top: -5px;
+    right: -6px;
+    background-color: #e63946;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.avatar {
+    background-color: #4a4e54;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nombre-alumno {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* --- PANEL CREDENCIAL DIGITAL --- */
+.panel-credencial {
+    flex: 1;
+    padding: 25px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.titulo-seccion {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.icono-titulo {
+    font-size: 32px;
+}
+
+.titulo-seccion h2 {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+/* Contenedor de las 2 tarjetas */
+.contenedor-tarjetas-credencial {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 45px;
+    flex-wrap: wrap;
+    margin: auto 0;
+}
+
+/* Diseño de cada credencial */
+.credencial-card {
+    width: 285px;
+    background-color: #f4f2f3;
+    color: #222222;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 2px solid #d1cfd0;
+}
+
+.credencial-header {
+    background-color: #ffffff;
+    padding-top: 10px;
+}
+
+.logos-institucionales {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 14px 8px 14px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #5c1028;
+}
+
+.banda-guinda-superior {
+    height: 16px;
+    background: linear-gradient(90deg, #7d1136 65%, #b88b4a 65%);
+}
+
+/* Cuerpo Frente */
+.credencial-cuerpo {
+    padding: 16px 18px;
+    text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.foto-credencial {
+    width: 95px;
+    height: 95px;
+    background-color: #dcdedf;
+    color: #8c9199;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    margin-bottom: 14px;
+    border: 2px solid #c4c6c8;
+}
+
+.alumno-credencial {
+    font-size: 14px;
+    font-weight: 800;
+    color: #1f2226;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.dato-carrera {
+    font-size: 11px;
+    font-weight: 700;
+    color: #444444;
+    margin-bottom: 3px;
+}
+
+.dato-grupo {
+    font-size: 11px;
+    font-weight: 600;
+    color: #555555;
+    margin-bottom: 10px;
+}
+
+.dato-matricula {
+    font-size: 10px;
+    font-weight: 700;
+    color: #7d1136;
+    letter-spacing: 0.5px;
+}
+
+/* Cuerpo Reverso */
+.credencial-cuerpo.reverso {
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.bloque-curp {
+    font-size: 11px;
+    color: #222222;
+}
+
+.bloque-curp span {
+    display: block;
+    font-weight: 600;
+    color: #555555;
+}
+
+.bloque-curp strong {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.caja-firma {
+    width: 100%;
+}
+
+.espacio-blanco {
+    height: 36px;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    margin-bottom: 3px;
+}
+
+.caja-firma p {
+    font-size: 8.5px;
+    font-weight: 700;
+    color: #333333;
+}
+
+.nombre-director {
+    font-size: 8px !important;
+    color: #7d1136 !important;
+}
+
+.cargo-director {
+    font-size: 8px !important;
+    color: #555555 !important;
+}
+
+.texto-legal {
+    font-size: 7.5px;
+    line-height: 1.3;
+    color: #444444;
+    text-align: center;
+}
+
+/* Pie de la Credencial */
+.credencial-footer {
+    background-color: #ffffff;
+    border-top: 4px solid #7d1136;
+    padding: 8px 14px;
+}
+
+.pie-especialidad {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #222222;
+}
+
+.icono-pie {
+    font-size: 20px;
+}
+
+.pie-especialidad strong {
+    display: block;
+    font-size: 9px;
+    color: #555555;
+}
+
+.pie-especialidad span {
+    font-size: 11px;
+    font-weight: 800;
+    color: #1f2226;
+}
+
+/* Botón Descargar */
+.contenedor-boton {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.boton-descargar {
+    background-color: #7d1136;
+    color: #ffffff;
+    border: none;
+    padding: 12px 38px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.boton-descargar:hover {
+    background-color: #5c0b27;
+    transform: scale(1.03);
+}
+
+/* Pie de página (Footer) */
+.pie-pagina {
+    text-align: center;
+    padding: 18px;
+    color: #999999;
+    font-size: 13px;
+    border-top: 1px solid #383c42;
+}
+
+.redes-sociales {
+    margin-top: 5px;
+}
+
+.redes-sociales a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.redes-sociales a:hover {
+    color: #d94b78;
+}

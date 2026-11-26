@@ -1,0 +1,296 @@
+/* Calendario mensual, horarios semanales y tarjetas de materias */
+
+.calendar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 10px 40px -24px rgba(15, 17, 21, 0.4);
+  overflow-x: auto;
+}
+
+.calendar__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.calendar__nav h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.calendar__grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  min-width: 620px;
+}
+
+.calendar__weekday {
+  padding: var(--space-xs);
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+}
+
+.calendar__day {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-height: 92px;
+  padding: 0.45rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.calendar__day:hover {
+  background-color: var(--color-primary-hover);
+  border-color: rgba(124, 22, 43, 0.25);
+}
+
+.calendar__day--empty {
+  background-color: var(--color-surface-alt);
+  border-style: dashed;
+  cursor: default;
+}
+
+.calendar__day--today .calendar__day-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+}
+
+.calendar__day--selected {
+  border-color: var(--color-primary);
+  box-shadow: inset 0 0 0 1px var(--color-primary);
+}
+
+.calendar__day-number {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.calendar__day-events {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.calendar__event {
+  display: block;
+  overflow: hidden;
+  padding: 0.15rem 0.3rem;
+  border-radius: 4px;
+  background-color: rgba(31, 35, 40, 0.08);
+  font-size: 0.68rem;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.calendar__event--danger { background-color: rgba(180, 35, 24, 0.13); color: #9b2018; }
+.calendar__event--warning { background-color: rgba(245, 158, 11, 0.18); color: #96530a; }
+.calendar__event--info { background-color: rgba(43, 108, 176, 0.14); color: #2b6cb0; }
+.calendar__event--success { background-color: rgba(47, 179, 107, 0.16); color: #1d7a4d; }
+
+.calendar__more {
+  font-size: 0.68rem;
+  color: var(--color-text-muted);
+}
+
+.calendar-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.calendar-detail__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.event-list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+  overflow: hidden;
+}
+
+.event-list__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.event-list__item + .event-list__item {
+  border-top: 1px solid var(--color-border);
+}
+
+.event-list__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.event-list__info p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.event-list__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+/* ---------- Horario semanal ---------- */
+
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(150px, 1fr));
+  gap: var(--space-sm);
+  min-width: 900px;
+}
+
+.week-day {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+}
+
+.week-day__title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--color-text-dark);
+}
+
+.week-day__empty {
+  margin: 0;
+  padding: var(--space-md) 0;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.schedule-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: var(--space-sm);
+  border-left: 4px solid var(--subject-color, var(--color-primary));
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  box-shadow: 0 4px 14px -10px rgba(15, 17, 21, 0.5);
+}
+
+.schedule-item__time {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.schedule-item__subject {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.schedule-item__meta {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Materias ---------- */
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-lg);
+}
+
+.subject-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--subject-color, var(--color-primary));
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+  box-shadow: 0 10px 40px -24px rgba(15, 17, 21, 0.4);
+}
+
+.subject-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.subject-card__code {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--subject-color, var(--color-primary));
+}
+
+.subject-card__title {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.subject-card__meta {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.subject-card__foot {
+  margin-top: auto;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 920px) {
+  .calendar { padding: var(--space-md); overflow-x: auto; }
+  .week-grid { grid-template-columns: repeat(6, minmax(140px, 1fr)); }
+}

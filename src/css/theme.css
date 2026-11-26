@@ -1,0 +1,479 @@
+/* Tema institucional: rescata el maquetado original de AguilApp
+   (fondo oscuro sidebar/header, acento guinda y tipografía clara)
+   con una capa minimalista: menos bordes, menos sombras y más respiro. */
+
+/* ---------- Acceso ---------- */
+
+.auth-layout {
+  background: radial-gradient(120% 100% at 50% 0%, #2b3036 0%, #1f2428 72%);
+}
+
+.auth-layout .footer__link {
+  color: var(--accent-soft, #ef93b2);
+}
+
+/* ---------- Paleta oscura del panel ----------
+   Se define dentro del shell para no afectar la tarjeta de acceso
+   ni la credencial, que conservan sus superficies claras. */
+
+.app-shell {
+  /* El color se hereda desde body; hay que fijarlo aquí para que todos los
+     textos y números sin color explícito se vean claros sobre el fondo oscuro. */
+  color: var(--color-text-dark);
+
+  --color-bg-light: #25292d;
+  --color-surface: #2c3137;
+  --color-surface-alt: #272c31;
+  --color-text-dark: #f3f5f6;
+  --color-text-muted: #adb5bd;
+  --color-border: #3a4047;
+  --color-input-bg: #23272b;
+  --color-input-border: #474e56;
+  --color-link: #ef93b2;
+  --color-primary-hover: rgba(228, 116, 156, 0.12);
+  --color-success: #52cf94;
+  --accent-soft: #f0a0bb;
+}
+
+/* ---------- Encabezado y menú lateral ---------- */
+
+.app-header {
+  background-color: #25292d;
+  border-bottom-color: #383c42;
+  box-shadow: none;
+}
+
+.app-header__title,
+.app-header__campus,
+.user-chip__name {
+  color: #f5f6f7;
+}
+
+.app-header__campus {
+  padding-left: var(--space-md);
+  border-left: 1px solid #4a5057;
+  color: #c9ced4;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.app-header__menu-bar {
+  background-color: #f5f6f7;
+}
+
+.user-chip {
+  background-color: #2d3238;
+  border-color: #383c42;
+}
+
+.user-chip__role {
+  color: #b7bdc4;
+}
+
+.app-sidebar {
+  padding: 25px 15px;
+  background-color: #1f2226;
+  border-right-color: #383c42;
+}
+
+.sidebar-nav__link,
+.sidebar__logout {
+  padding: 12px 15px;
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+
+.sidebar-nav__item--active .sidebar-nav__link,
+.sidebar-nav__link:hover,
+.sidebar__logout:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.sidebar__branding-icon {
+  width: 1.4rem;
+  height: 1.4rem;
+  stroke: #ffffff;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sidebar__footer {
+  border-top-color: #383c42;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.sidebar__branding {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: var(--space-sm);
+}
+
+.sidebar__branding .circulo-aguila {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  font-size: 22px;
+}
+
+.sidebar__branding p {
+  color: #c9ced4;
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.1;
+}
+
+.sidebar__branding strong {
+  display: block;
+  color: #ffffff;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+
+.header__campus {
+  padding-left: var(--space-md);
+  border-left: 1px solid currentColor;
+  font-size: 0.85rem;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+/* ---------- Superficies, botones y estados ---------- */
+
+.app-shell .home-hero {
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  background: radial-gradient(120% 120% at 0% 0%, #30363c 0%, #272c31 100%);
+  border-color: var(--color-border);
+  box-shadow: 0 14px 36px -24px rgba(0, 0, 0, 0.75);
+}
+
+.home-hero__badge {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  font-size: 1.7rem;
+}
+
+.home-hero__badge-icon {
+  width: 1.7rem;
+  height: 1.7rem;
+  stroke: #ffffff;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.home-hero__text {
+  flex: 1;
+  min-width: 220px;
+}
+
+.home-hero__title {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+}
+
+.app-shell .btn:hover,
+.app-shell .icon-btn:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.app-shell .btn--primary:hover {
+  background-color: var(--color-primary-strong);
+}
+
+.app-shell .btn--danger:hover {
+  background-color: #912018;
+}
+
+.app-shell .icon-btn:hover {
+  color: var(--accent-soft);
+}
+
+.app-shell .info-card__icon--muted,
+.app-shell .empty__icon {
+  background-color: rgba(255, 255, 255, 0.07);
+  color: var(--color-text-muted);
+}
+
+.app-shell .badge {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.app-shell .badge--primary {
+  background-color: rgba(125, 17, 54, 0.4);
+  color: var(--accent-soft);
+}
+
+.app-shell .badge--info {
+  background-color: rgba(59, 144, 220, 0.2);
+  color: #9ccbff;
+}
+
+.app-shell .badge--success {
+  background-color: rgba(47, 179, 107, 0.18);
+  color: #7ee0ab;
+}
+
+.app-shell .badge--warning {
+  background-color: rgba(245, 158, 11, 0.18);
+  color: #f2c47a;
+}
+
+.app-shell .badge--danger {
+  background-color: rgba(180, 35, 24, 0.22);
+  color: #ffb3ab;
+}
+
+.app-shell .stat-card__icon {
+  background-color: rgba(125, 17, 54, 0.4);
+  color: var(--accent-soft);
+}
+
+.app-shell .stat-card--info .stat-card__icon {
+  background-color: rgba(59, 144, 220, 0.18);
+  color: #9ccbff;
+}
+
+.app-shell .stat-card--success .stat-card__icon {
+  background-color: rgba(47, 179, 107, 0.18);
+  color: #7ee0ab;
+}
+
+.app-shell .stat-card--warning .stat-card__icon {
+  background-color: rgba(245, 158, 11, 0.18);
+  color: #f2c47a;
+}
+
+.app-shell .info-card:hover {
+  border-color: rgba(228, 116, 156, 0.35);
+}
+
+.app-shell .info-card__link,
+.app-shell .list__time,
+.app-shell .schedule-item__time {
+  color: var(--accent-soft);
+}
+
+.app-shell .data-table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.035);
+}
+
+.app-shell .alert {
+  border-color: rgba(59, 144, 220, 0.3);
+  background-color: rgba(59, 144, 220, 0.1);
+}
+
+.app-shell .alert--warning {
+  border-color: rgba(245, 158, 11, 0.32);
+  background-color: rgba(245, 158, 11, 0.1);
+}
+
+.app-shell .field__input:focus {
+  box-shadow: 0 0 0 3px rgba(125, 17, 54, 0.32);
+}
+
+.app-shell .modal {
+  border: 1px solid var(--color-border);
+}
+
+/* ---------- Calendario y horario ---------- */
+
+.app-shell .calendar__event {
+  background-color: rgba(255, 255, 255, 0.09);
+  color: var(--color-text-dark);
+}
+
+.app-shell .calendar__event--danger { background-color: rgba(200, 70, 60, 0.22); color: #ffb3ab; }
+.app-shell .calendar__event--warning { background-color: rgba(245, 158, 11, 0.18); color: #f2c47a; }
+.app-shell .calendar__event--info { background-color: rgba(59, 144, 220, 0.2); color: #9ccbff; }
+.app-shell .calendar__event--success { background-color: rgba(47, 179, 107, 0.18); color: #7ee0ab; }
+
+/* ---------- Frase institucional del panel ---------- */
+
+.motivation-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  overflow: hidden;
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(120deg, #64102b 0%, #7d1136 55%, #9b1b43 100%);
+  color: #fff;
+}
+
+.motivation-card__icon {
+  position: absolute;
+  right: clamp(0.5rem, 3vw, 2rem);
+  bottom: -0.75rem;
+  width: clamp(4rem, 10vw, 7rem);
+  height: clamp(4rem, 10vw, 7rem);
+  stroke: #ffffff;
+  fill: none;
+  stroke-width: 1.2;
+  opacity: 0.14;
+  pointer-events: none;
+}
+
+.motivation-card__phrase {
+  position: relative;
+  margin: 0;
+  max-width: 28ch;
+  font-size: clamp(1.1rem, 2.6vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.motivation-card__brand {
+  position: relative;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  opacity: 0.8;
+}
+
+@media (max-width: 720px) {
+  .app-header__campus,
+  .header__campus {
+    display: none;
+  }
+}
+
+/* ---------- Responsivo ---------- */
+
+/* Evita que grids y tarjetas se desborden cuando el contenido es ancho. */
+.panel,
+.stat-card,
+.info-card,
+.subject-card,
+.modal {
+  min-width: 0;
+}
+
+.table-wrap {
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 920px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .toolbar__search {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .toolbar__search .field__input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .toolbar__select {
+    width: 100%;
+  }
+
+  /* Las tablas se desplazan dentro de .table-wrap en vez de aplastarse. */
+  .data-table {
+    min-width: 680px;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-main {
+    padding: var(--space-md) var(--space-sm);
+    gap: var(--space-lg);
+  }
+
+  .page-head {
+    align-items: flex-start;
+  }
+
+  .page-head__actions {
+    width: 100%;
+  }
+
+  .page-head__actions .btn {
+    flex: 1 1 auto;
+  }
+
+  .stats-grid,
+  .cards-grid,
+  .subject-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero,
+  .panel__head,
+  .panel__body,
+  .modal__head,
+  .modal__body,
+  .modal__foot {
+    padding: var(--space-md);
+  }
+
+  .modal__foot {
+    flex-wrap: wrap;
+  }
+
+  .modal__foot .btn {
+    flex: 1 1 140px;
+  }
+
+  .calendar {
+    padding: var(--space-sm);
+  }
+
+  .motivation-card {
+    padding: var(--space-lg);
+  }
+}
+
+@media (max-width: 420px) {
+  .user-chip__avatar {
+    width: 2rem;
+    height: 2rem;
+    font-size: 0.75rem;
+  }
+
+  .home-hero__badge {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .home-hero__badge-icon {
+    width: 1.35rem;
+    height: 1.35rem;
+  }
+
+  .data-table {
+    min-width: 600px;
+  }
+
+  .login-card__body {
+    padding: calc(var(--space-2xl) + var(--space-xs)) var(--space-lg) var(--space-lg);
+  }
+}

@@ -1,0 +1,19 @@
+/* Punto de entrada de estilos: base → layout → componentes → páginas */
+
+@import url("./base/variables.css");
+@import url("./base/reset.css");
+@import url("./base/base.css");
+
+@import url("./layout/auth.css");
+@import url("./layout/app-shell.css");
+
+@import url("./components/header.css");
+@import url("./components/login-card.css");
+@import url("./components/footer.css");
+@import url("./components/ui.css");
+
+@import url("./pages/credential.css");
+@import url("./pages/calendar.css");
+
+/* Tema institucional (último, para sobrescribir los componentes base) */
+@import url("./theme.css");

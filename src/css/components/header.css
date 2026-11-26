@@ -1,0 +1,37 @@
+.header {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-md);
+  color: var(--color-text-light);
+}
+
+.header__logo {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.header__title {
+  font-size: clamp(1.1rem, 2.2vw, 1.6rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+}
+
+@media (max-width: 480px) {
+  .header__logo {
+    width: 34px;
+    height: 34px;
+  }
+}

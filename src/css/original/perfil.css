@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #25292d;
+    color: #ffffff;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- BARRA LATERAL --- */
+.barra-lateral {
+    width: 260px;
+    background-color: #1f2226;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px 15px;
+    border-right: 1px solid #383c42;
+}
+
+.logo-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #383c42;
+}
+
+.circulo-aguila {
+    background-color: #7d1136;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.logo-sidebar h1 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.menu-lateral ul {
+    list-style: none;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-lateral a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e0e0e0;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.menu-lateral li.activo a,
+.menu-lateral a:hover {
+    background-color: #7d1136;
+    color: #ffffff;
+}
+
+.pie-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 20px;
+    border-top: 1px solid #383c42;
+}
+
+.texto-cecytech p {
+    font-size: 14px;
+    font-style: italic;
+}
+
+.texto-cecytech span {
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* --- CONTENIDO DERECHO --- */
+.contenido-derecho {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado Superior */
+.encabezado-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    border-bottom: 1px solid #383c42;
+}
+
+.nombre-plantel {
+    font-size: 20px;
+    font-weight: 400;
+    color: #e0e0e0;
+}
+
+.perfil-usuario {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.notificacion {
+    position: relative;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.insignia {
+    position: absolute;
+    top: -5px;
+    right: -6px;
+    background-color: #e63946;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.avatar {
+    background-color: #4a4e54;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nombre-alumno {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* --- PANEL PERFIL --- */
+.panel-perfil {
+    flex: 1;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Tarjeta Izquierda del Alumno */
+.tarjeta-alumno {
+    background-color: #3a3d42;
+    border-radius: 18px;
+    padding: 35px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.cabecera-alumno {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.foto-perfil-grande {
+    width: 95px;
+    height: 95px;
+    min-width: 95px;
+    background-color: #e2e4e6;
+    color: #7d828a;
+    border-radius: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+}
+
+.cabecera-alumno h2 {
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: #f0f0f0;
+}
+
+.datos-academicos {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.datos-academicos li {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icono-dato {
+    font-size: 30px;
+    width: 40px;
+    text-align: center;
+}
+
+.datos-academicos p {
+    font-size: 18px;
+    color: #e6e6e6;
+}
+
+.boton-editar {
+    width: 65%;
+    margin: 0 auto;
+    padding: 13px;
+    background-color: #821238;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.boton-editar:hover {
+    background-color: #630c29;
+    transform: scale(1.03);
+}
+
+/* Columna Derecha: 4 Tarjetas de Contacto */
+.columna-datos {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.tarjeta-info {
+    background-color: #3a3d42;
+    border-radius: 16px;
+    padding: 20px 28px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.icono-info {
+    font-size: 38px;
+    width: 48px;
+    text-align: center;
+}
+
+.texto-info h3 {
+    font-size: 16px;
+    font-weight: 400;
+    color: #c93b6b;
+    margin-bottom: 4px;
+}
+
+.texto-info p {
+    font-size: 19px;
+    font-weight: 500;
+    color: #ffffff;
+    word-break: break-all;
+}
+
+/* Pie de página (Footer) */
+.pie-pagina {
+    text-align: center;
+    padding: 18px;
+    color: #999999;
+    font-size: 13px;
+    border-top: 1px solid #383c42;
+}
+
+.redes-sociales {
+    margin-top: 5px;
+}
+
+.redes-sociales a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.redes-sociales a:hover {
+    color: #d94b78;
+}

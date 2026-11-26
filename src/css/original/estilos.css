@@ -1,0 +1,209 @@
+/* Reinicio básico de márgenes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo oscuro inspirado en tu diseño */
+body {
+    background-color: #1f2428;
+    color: #222222;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Encabezado (Header) */
+.encabezado-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    color: #ffffff;
+}
+
+.logo-contenedor {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icono-aguila {
+    background-color: #7d1136;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.logo-contenedor h1 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.menu-navegacion ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu-navegacion a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.menu-navegacion a:hover {
+    color: #d94b78;
+}
+
+/* Contenedor central de la tarjeta */
+.contenedor-principal {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Tarjeta blanca de Inicio de Sesión */
+.tarjeta-login {
+    background-color: #f9f6f7;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    border: 8px solid #ffffff;
+}
+
+/* Franja color guinda superior de la tarjeta */
+.cabecera-tarjeta {
+    background-color: #7d1136;
+    color: #ffffff;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-tarjeta {
+    font-size: 28px;
+}
+
+.cabecera-tarjeta h2 {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+/* Formulario */
+.formulario-login {
+    padding: 35px 30px;
+}
+
+.grupo-input {
+    margin-bottom: 22px;
+}
+
+.grupo-input label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f2428;
+    margin-bottom: 8px;
+}
+
+.caja-input {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.caja-input input {
+    width: 100%;
+    padding: 12px 40px 12px 15px;
+    background-color: #e4e1e2;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #222222;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.caja-input input:focus {
+    border-color: #7d1136;
+    background-color: #ffffff;
+}
+
+.icono-input {
+    position: absolute;
+    right: 12px;
+    font-size: 18px;
+    color: #444444;
+    pointer-events: none;
+}
+
+/* Enlace de contraseña olvidada */
+.enlace-recuperar {
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.enlace-recuperar a {
+    color: #1f2428;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.enlace-recuperar a:hover {
+    text-decoration: underline;
+    color: #7d1136;
+}
+
+/* Botón guinda redondeado */
+.boton-ingresar {
+    width: 100%;
+    padding: 14px;
+    background-color: #7d1136;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.boton-ingresar:hover {
+    background-color: #5c0b27;
+    transform: scale(1.02);
+}
+
+/* Pie de página (Footer) */
+.pie-pagina {
+    text-align: center;
+    padding: 20px;
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+.redes-sociales {
+    margin-top: 8px;
+}
+
+.redes-sociales a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.redes-sociales a:hover {
+    color: #d94b78;
+}

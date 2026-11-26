@@ -1,0 +1,403 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #25292d;
+    color: #ffffff;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- BARRA LATERAL --- */
+.barra-lateral {
+    width: 260px;
+    background-color: #1f2226;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px 15px;
+    border-right: 1px solid #383c42;
+}
+
+.logo-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #383c42;
+}
+
+.circulo-aguila {
+    background-color: #7d1136;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.logo-sidebar h1 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.menu-lateral ul {
+    list-style: none;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-lateral a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e0e0e0;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.menu-lateral li.activo a,
+.menu-lateral a:hover {
+    background-color: #7d1136;
+    color: #ffffff;
+}
+
+.pie-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 20px;
+    border-top: 1px solid #383c42;
+}
+
+.texto-cecytech p {
+    font-size: 14px;
+    font-style: italic;
+}
+
+.texto-cecytech span {
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* --- CONTENIDO DERECHO --- */
+.contenido-derecho {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado Superior */
+.encabezado-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    border-bottom: 1px solid #383c42;
+}
+
+.nombre-plantel {
+    font-size: 20px;
+    font-weight: 400;
+    color: #e0e0e0;
+}
+
+.perfil-usuario {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.notificacion {
+    position: relative;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.insignia {
+    position: absolute;
+    top: -5px;
+    right: -6px;
+    background-color: #e63946;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.avatar {
+    background-color: #4a4e54;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nombre-alumno {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* Panel Principal */
+.panel-principal {
+    flex: 1;
+    padding: 30px 35px;
+}
+
+/* Bienvenida y Fecha */
+.seccion-bienvenida {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.saludo-caja {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icono-casa-grande {
+    background-color: #363a40;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.saludo-caja h2 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.saludo-caja p {
+    color: #b0b3b8;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.fecha-hora {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+.reloj-pill {
+    background-color: #3e4247;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+/* 4 Tarjetas de Resumen */
+.cuadricula-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.tarjeta-estadistica {
+    background-color: #a6787e;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s;
+}
+
+.tarjeta-estadistica:hover {
+    transform: translateY(-4px);
+}
+
+.tarjeta-estadistica h3 {
+    color: #5c1028;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.dato-tarjeta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.icono-stat {
+    font-size: 32px;
+}
+
+.numero-stat {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* Sección Inferior */
+.seccion-inferior {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 25px;
+}
+
+/* Tarjeta Eventos */
+.tarjeta-eventos {
+    background-color: #383b40;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+.cabecera-eventos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.cabecera-eventos h3 {
+    color: #c93b6b;
+    font-size: 19px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cabecera-eventos a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.cabecera-eventos a:hover {
+    text-decoration: underline;
+}
+
+.lista-eventos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.item-evento {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #4c5057;
+}
+
+.item-evento:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.fecha-badge {
+    background-color: #6b243b;
+    padding: 8px 14px;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 58px;
+}
+
+.fecha-badge span {
+    display: block;
+    font-size: 12px;
+    color: #e0b0bf;
+}
+
+.fecha-badge strong {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.item-evento p {
+    font-size: 16px;
+    color: #f0f0f0;
+}
+
+/* Tarjeta Motivacional Guinda */
+.tarjeta-frase {
+    background-color: #6e0d2e;
+    border-radius: 16px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.marca-agua-aguila {
+    position: absolute;
+    right: -10px;
+    top: -10px;
+    font-size: 120px;
+    opacity: 0.12;
+    pointer-events: none;
+}
+
+.frase-texto {
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 500;
+    margin-bottom: 25px;
+    z-index: 1;
+}
+
+.firma-app {
+    align-self: flex-end;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 600;
+    color: #f4d3de;
+    z-index: 1;
+}
+
+/* Pie de página (Footer) */
+.pie-pagina {
+    text-align: center;
+    padding: 18px;
+    color: #999999;
+    font-size: 13px;
+    border-top: 1px solid #383c42;
+}
+
+.redes-sociales {
+    margin-top: 5px;
+}
+
+.redes-sociales a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.redes-sociales a:hover {
+    color: #d94b78;
+}

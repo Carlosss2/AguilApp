@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AguilApp logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9f1f3a"/>
+      <stop offset="100%" stop-color="#7c162b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#g)"/>
+  <path d="M32 10 L44 26 L38 26 L48 40 L36 36 L32 50 L28 36 L16 40 L26 26 L20 26 Z" fill="#ffffff"/>
+  <circle cx="32" cy="28" r="2" fill="#7c162b"/>
+</svg>

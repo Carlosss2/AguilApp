@@ -1,0 +1,39 @@
+:root {
+  /* Colores */
+  --color-bg-dark: #1f2226;
+  --color-bg-light: #f5f6f8;
+  --color-primary: #7d1136;
+  --color-primary-strong: #64102b;
+  --color-primary-hover: rgba(125, 17, 54, 0.1);
+  --color-surface: #ffffff;
+  --color-surface-alt: #fbfbfc;
+  --color-text-dark: #1f2328;
+  --color-text-light: #f8f9fa;
+  --color-text-muted: #6b6f76;
+  --color-input-bg: #f7f8fa;
+  --color-input-border: #e6e8eb;
+  --color-border: #eef0f2;
+  --color-link: #7d1136;
+  --accent-soft: #ef93b2;
+  --color-success: #2fb36b;
+
+  /* Espaciados base */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 2.5rem;
+  --space-3xl: 3rem;
+
+  /* Tipografías */
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+
+  /* Radios y sombras */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 9999px;
+  --shadow-elevated: 0 20px 40px -20px rgba(15, 17, 21, 0.6), 0 40px 60px -30px rgba(15, 17, 21, 0.45);
+}

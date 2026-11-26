@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #25292d;
+    color: #ffffff;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- BARRA LATERAL --- */
+.barra-lateral {
+    width: 260px;
+    background-color: #1f2226;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px 15px;
+    border-right: 1px solid #383c42;
+}
+
+.logo-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #383c42;
+}
+
+.circulo-aguila {
+    background-color: #7d1136;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.logo-sidebar h1 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.menu-lateral ul {
+    list-style: none;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-lateral a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e0e0e0;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.menu-lateral li.activo a,
+.menu-lateral a:hover {
+    background-color: #7d1136;
+    color: #ffffff;
+}
+
+.pie-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 20px;
+    border-top: 1px solid #383c42;
+}
+
+.texto-cecytech p {
+    font-size: 14px;
+    font-style: italic;
+}
+
+.texto-cecytech span {
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* --- CONTENIDO DERECHO --- */
+.contenido-derecho {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado Superior */
+.encabezado-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    border-bottom: 1px solid #383c42;
+}
+
+.nombre-plantel {
+    font-size: 20px;
+    font-weight: 400;
+    color: #e0e0e0;
+}
+
+.perfil-usuario {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.notificacion {
+    position: relative;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.insignia {
+    position: absolute;
+    top: -5px;
+    right: -6px;
+    background-color: #e63946;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.avatar {
+    background-color: #4a4e54;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nombre-alumno {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* --- PANEL MATERIAS --- */
+.panel-materias {
+    flex: 1;
+    padding: 25px 35px;
+}
+
+/* Pastilla Título Guinda */
+.pastilla-titulo {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    background-color: #7d1136;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 14px;
+    margin-bottom: 28px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.pastilla-titulo span {
+    font-size: 28px;
+}
+
+.pastilla-titulo h2 {
+    font-size: 26px;
+    font-weight: 500;
+}
+
+/* Cuadrícula 3x3 de Materias */
+.grid-materias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.tarjeta-materia {
+    background-color: #f4f2f3;
+    color: #1f2226;
+    border-radius: 12px;
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 135px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s;
+}
+
+.tarjeta-materia:hover {
+    transform: translateY(-4px);
+}
+
+.cabecera-materia {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.icono-materia {
+    font-size: 32px;
+}
+
+.cabecera-materia h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #1f2226;
+    line-height: 1.2;
+}
+
+.docente-materia {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+    min-height: 24px;
+}
+
+.docente-materia span {
+    font-size: 20px;
+}
+
+.docente-materia p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333333;
+}
+
+/* Bordes laterales gruesos con tus colores exactos */
+.borde-azul {
+    border-left: 14px solid #6b88b5;
+    border-right: 14px solid #6b88b5;
+}
+
+.borde-lima {
+    border-left: 14px solid #c2b238;
+    border-right: 14px solid #c2b238;
+}
+
+.borde-cafe {
+    border-left: 14px solid #a68265;
+    border-right: 14px solid #a68265;
+}
+
+.borde-verde {
+    border-left: 14px solid #4ea864;
+    border-right: 14px solid #4ea864;
+}
+
+.borde-amarillo {
+    border-left: 14px solid #d4c455;
+    border-right: 14px solid #d4c455;
+}
+
+.borde-morado {
+    border-left: 14px solid #9e47b8;
+    border-right: 14px solid #9e47b8;
+}
+
+.borde-rojo {
+    border-left: 14px solid #b06c75;
+    border-right: 14px solid #b06c75;
+}
+
+.borde-naranja {
+    border-left: 14px solid #b8844c;
+    border-right: 14px solid #b8844c;
+}
+
+.borde-rosa {
+    border-left: 14px solid #d982b5;
+    border-right: 14px solid #d982b5;
+}
+
+/* Pie de página (Footer) */
+.pie-pagina {
+    text-align: center;
+    padding: 18px;
+    color: #999999;
+    font-size: 13px;
+    border-top: 1px solid #383c42;
+}
+
+.redes-sociales {
+    margin-top: 5px;
+}
+
+.redes-sociales a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.redes-sociales a:hover {
+    color: #d94b78;
+}

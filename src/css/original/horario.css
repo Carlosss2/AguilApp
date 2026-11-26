@@ -1,0 +1,321 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #25292d;
+    color: #ffffff;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- BARRA LATERAL --- */
+.barra-lateral {
+    width: 260px;
+    background-color: #1f2226;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px 15px;
+    border-right: 1px solid #383c42;
+}
+
+.logo-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #383c42;
+}
+
+.circulo-aguila {
+    background-color: #7d1136;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.logo-sidebar h1 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.menu-lateral ul {
+    list-style: none;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-lateral a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e0e0e0;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.menu-lateral li.activo a,
+.menu-lateral a:hover {
+    background-color: #7d1136;
+    color: #ffffff;
+}
+
+.pie-sidebar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 20px;
+    border-top: 1px solid #383c42;
+}
+
+.texto-cecytech p {
+    font-size: 14px;
+    font-style: italic;
+}
+
+.texto-cecytech span {
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* --- CONTENIDO DERECHO --- */
+.contenido-derecho {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado Superior */
+.encabezado-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    border-bottom: 1px solid #383c42;
+}
+
+.nombre-plantel {
+    font-size: 20px;
+    font-weight: 400;
+    color: #e0e0e0;
+}
+
+.perfil-usuario {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.notificacion {
+    position: relative;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.insignia {
+    position: absolute;
+    top: -5px;
+    right: -6px;
+    background-color: #e63946;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.avatar {
+    background-color: #4a4e54;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nombre-alumno {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* --- PANEL HORARIO --- */
+.panel-horario {
+    flex: 1;
+    padding: 25px 35px;
+}
+
+.titulo-seccion {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.icono-titulo {
+    font-size: 32px;
+}
+
+.titulo-seccion h2 {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+/* Tabla de Horario */
+.contenedor-tabla {
+    background-color: #36393f;
+    border-radius: 16px;
+    padding: 15px;
+    overflow-x: auto;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.tabla-horario {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    table-layout: fixed;
+    min-width: 750px;
+}
+
+.tabla-horario th {
+    padding: 14px 8px;
+    font-size: 17px;
+    font-weight: 500;
+    color: #ffffff;
+    border-bottom: 2px solid #4e5259;
+    border-right: 1px solid #4e5259;
+}
+
+.tabla-horario th:last-child {
+    border-right: none;
+}
+
+.tabla-horario td {
+    padding: 6px;
+    border-bottom: 1px solid #4e5259;
+    border-right: 1px solid #4e5259;
+    height: 54px;
+    vertical-align: middle;
+}
+
+.tabla-horario td:last-child {
+    border-right: none;
+}
+
+.tabla-horario tr:last-child td {
+    border-bottom: none;
+}
+
+.celda-hora {
+    font-size: 14px;
+    color: #e0e0e0;
+    font-weight: 500;
+}
+
+/* Fila de Receso */
+.fila-receso td {
+    background-color: #41454c;
+    height: 44px;
+}
+
+.texto-receso {
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+/* Etiquetas de Materias con tus colores exactos */
+.materia {
+    padding: 10px 6px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    line-height: 1.2;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.materia.doble {
+    min-height: 94px;
+    font-size: 13px;
+}
+
+.ingles {
+    background-color: #a68265;
+}
+
+.lengua {
+    background-color: #6b88b5;
+}
+
+.cultura {
+    background-color: #9e47b8;
+}
+
+.socioemocional {
+    background-color: #c2b238;
+}
+
+.naturales {
+    background-color: #4ea864;
+}
+
+.filosofico {
+    background-color: #b5a642;
+}
+
+.sociales {
+    background-color: #b8844c;
+}
+
+.matematico {
+    background-color: #b06c75;
+}
+
+.taller {
+    background-color: #b3789e;
+}
+
+/* Pie de página (Footer) */
+.pie-pagina {
+    text-align: center;
+    padding: 18px;
+    color: #999999;
+    font-size: 13px;
+    border-top: 1px solid #383c42;
+}
+
+.redes-sociales {
+    margin-top: 5px;
+}
+
+.redes-sociales a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.redes-sociales a:hover {
+    color: #d94b78;
+}
